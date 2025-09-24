@@ -1,0 +1,245 @@
+[
+  {
+    "Agent": "Astra",
+    "Aggro": 1.0,
+    "Control": 4.0,
+    "Midrange": 5.0,
+    "A": 0.1,
+    "C": 0.4,
+    "M": 0.5
+  },
+  {
+    "Agent": "Breach",
+    "Aggro": 7.0,
+    "Control": 2.0,
+    "Midrange": 1.0,
+    "A": 0.7,
+    "C": 0.2,
+    "M": 0.1
+  },
+  {
+    "Agent": "Brimstone",
+    "Aggro": 5.0,
+    "Control": 5.0,
+    "Midrange": 0.0,
+    "A": 0.5,
+    "C": 0.5,
+    "M": 0.0
+  },
+  {
+    "Agent": "Chamber",
+    "Aggro": 5.0,
+    "Control": 5.0,
+    "Midrange": 0.0,
+    "A": 0.5,
+    "C": 0.5,
+    "M": 0.0
+  },
+  {
+    "Agent": "Clove",
+    "Aggro": 2.0,
+    "Control": 4.0,
+    "Midrange": 4.0,
+    "A": 0.2,
+    "C": 0.4,
+    "M": 0.4
+  },
+  {
+    "Agent": "Cypher",
+    "Aggro": 0.0,
+    "Control": 9.0,
+    "Midrange": 1.0,
+    "A": 0.0,
+    "C": 0.9,
+    "M": 0.1
+  },
+  {
+    "Agent": "Deadlock",
+    "Aggro": 1.0,
+    "Control": 4.0,
+    "Midrange": 5.0,
+    "A": 0.1,
+    "C": 0.4,
+    "M": 0.5
+  },
+  {
+    "Agent": "Fade",
+    "Aggro": 3.0,
+    "Control": 3.0,
+    "Midrange": 4.0,
+    "A": 0.3,
+    "C": 0.3,
+    "M": 0.4
+  },
+  {
+    "Agent": "Gekko",
+    "Aggro": 2.0,
+    "Control": 2.0,
+    "Midrange": 6.0,
+    "A": 0.2,
+    "C": 0.2,
+    "M": 0.6
+  },
+  {
+    "Agent": "Harbor",
+    "Aggro": 5.0,
+    "Control": 3.0,
+    "Midrange": 2.0,
+    "A": 0.5,
+    "C": 0.3,
+    "M": 0.2
+  },
+  {
+    "Agent": "Iso",
+    "Aggro": 5.0,
+    "Control": 2.0,
+    "Midrange": 3.0,
+    "A": 0.5,
+    "C": 0.2,
+    "M": 0.3
+  },
+  {
+    "Agent": "Jett",
+    "Aggro": 8.0,
+    "Control": 2.0,
+    "Midrange": 0.0,
+    "A": 0.8,
+    "C": 0.2,
+    "M": 0.0
+  },
+  {
+    "Agent": "KAY/O",
+    "Aggro": 5.0,
+    "Control": 4.0,
+    "Midrange": 1.0,
+    "A": 0.5,
+    "C": 0.4,
+    "M": 0.1
+  },
+  {
+    "Agent": "Killjoy",
+    "Aggro": 3.0,
+    "Control": 7.0,
+    "Midrange": 0.0,
+    "A": 0.3,
+    "C": 0.7,
+    "M": 0.0
+  },
+  {
+    "Agent": "Neon",
+    "Aggro": 5.0,
+    "Control": 3.0,
+    "Midrange": 2.0,
+    "A": 0.5,
+    "C": 0.3,
+    "M": 0.2
+  },
+  {
+    "Agent": "Omen",
+    "Aggro": 3.0,
+    "Control": 6.0,
+    "Midrange": 1.0,
+    "A": 0.3,
+    "C": 0.6,
+    "M": 0.1
+  },
+  {
+    "Agent": "Phoenix",
+    "Aggro": 6.0,
+    "Control": 2.0,
+    "Midrange": 2.0,
+    "A": 0.6,
+    "C": 0.2,
+    "M": 0.2
+  },
+  {
+    "Agent": "Raze",
+    "Aggro": 6.0,
+    "Control": 1.0,
+    "Midrange": 3.0,
+    "A": 0.6,
+    "C": 0.1,
+    "M": 0.3
+  },
+  {
+    "Agent": "Reyna",
+    "Aggro": 7.0,
+    "Control": 0.0,
+    "Midrange": 3.0,
+    "A": 0.7,
+    "C": 0.0,
+    "M": 0.3
+  },
+  {
+    "Agent": "Sage",
+    "Aggro": 0.0,
+    "Control": 6.0,
+    "Midrange": 4.0,
+    "A": 0.0,
+    "C": 0.6,
+    "M": 0.4
+  },
+  {
+    "Agent": "Skye",
+    "Aggro": 2.0,
+    "Control": 2.0,
+    "Midrange": 6.0,
+    "A": 0.2,
+    "C": 0.2,
+    "M": 0.6
+  },
+  {
+    "Agent": "Sova",
+    "Aggro": 1.0,
+    "Control": 6.0,
+    "Midrange": 3.0,
+    "A": 0.1,
+    "C": 0.6,
+    "M": 0.3
+  },
+  {
+    "Agent": "Tejo",
+    "Aggro": 4.0,
+    "Control": 4.0,
+    "Midrange": 2.0,
+    "A": 0.4,
+    "C": 0.4,
+    "M": 0.2
+  },
+  {
+    "Agent": "Viper",
+    "Aggro": 1.0,
+    "Control": 8.0,
+    "Midrange": 1.0,
+    "A": 0.1,
+    "C": 0.8,
+    "M": 0.1
+  },
+  {
+    "Agent": "Vyse",
+    "Aggro": 3.0,
+    "Control": 5.0,
+    "Midrange": 2.0,
+    "A": 0.3,
+    "C": 0.5,
+    "M": 0.2
+  },
+  {
+    "Agent": "Waylay",
+    "Aggro": 8.0,
+    "Control": 1.0,
+    "Midrange": 1.0,
+    "A": 0.8,
+    "C": 0.1,
+    "M": 0.1
+  },
+  {
+    "Agent": "Yoru",
+    "Aggro": 5.0,
+    "Control": 2.0,
+    "Midrange": 3.0,
+    "A": 0.5,
+    "C": 0.2,
+    "M": 0.3
+  }
+]
